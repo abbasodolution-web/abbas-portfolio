@@ -10,7 +10,7 @@
     const dark = theme === 'dark';
     themeBtn.querySelector('span').textContent = dark ? '☀' : '☾';
     themeBtn.setAttribute('aria-label', dark ? 'Switch to silver theme' : 'Switch to graphite theme');
-    document.querySelector('meta[name="theme-color"]').content = dark ? '#0e1012' : '#e8ebed';
+    document.querySelector('meta[name="theme-color"]').content = dark ? '#111214' : '#f4f4f3';
   };
   applyTheme(root.dataset.theme === 'light' ? 'light' : 'dark');
   themeBtn.addEventListener('click', () => {
@@ -95,7 +95,7 @@
       location.replace('projects.html' + location.hash);
       return;
     }
-    const details = target.closest('details');
+    const details = target.closest('details') || target.querySelector('[data-open-on-anchor]');
     if (details && !details.open) {
       details.open = true;
       target.scrollIntoView();
@@ -133,6 +133,7 @@
   // Contact form: prepares an email draft (no server)
   const form = document.querySelector('#form');
   if (!form) return;
+  form.hidden = false;
   form.addEventListener('submit', e => {
     e.preventDefault();
     for (const name of ['name', 'message']) {

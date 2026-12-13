@@ -9,13 +9,13 @@ Run `python3 -m http.server 8770` in this directory, then open http://localhost:
 
 ## Edit
 
-- Content, metadata and structured data: `index.html`.
+- Home, dashboard, FAQ and their metadata: `index.html`.
+- App cards, demo archive and catalog metadata: `projects.html`.
 - Design (graphite / silver / dark-gold tokens, both themes, responsive layout): `css/site.css`.
 - Theme toggle, mobile menu, galleries, scroll reveal and email enquiry: `js/site.js`.
-- Latest-release video: `assets/video/` (720p H.264, faststart) with poster `assets/img/uah4-poster.webp`.
+- Latest-release video: `assets/video/` (720p H.264, faststart) with its WebP poster in `assets/img/`.
 - App screenshots: `assets/img/`. Portrait: `assets/img/portrait-v5.webp` and its small variant.
-- Social sharing preview: `assets/og-v10.png`.
-- New release: update the "Latest release" section, the app card versions and add a card to "Updates from LinkedIn".
+- For a new release, update the home spotlight, catalog card, dashboard timeline, structured data and sitemap.
 
 The contact form prepares an email draft in the visitor's email application.
 It does not submit to a server. No placeholder testimonials are displayed.
@@ -23,7 +23,7 @@ It does not submit to a server. No placeholder testimonials are displayed.
 ## Publish
 
 GitHub Pages serves this repository from `main`. Push reviewed changes to publish.
-Increment the CSS and JS query versions in `index.html` for new releases.
+Increment the CSS and JS query versions in both HTML pages when their shared stylesheet or script changes.
 
 ## Accessibility
 
