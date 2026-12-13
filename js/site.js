@@ -47,6 +47,8 @@
     const slides = [...gallery.querySelectorAll('.gallery-stage figure')];
     const count = gallery.querySelector('.count');
     let i = 0;
+    slides.slice(1).forEach(slide => { slide.hidden = true; });
+    gallery.classList.add('enhanced');
     const pad = n => String(n).padStart(2, '0');
     const show = step => {
       slides[i].hidden = true;
@@ -78,15 +80,59 @@
         entry.target.classList.add('in');
         reveal.unobserve(entry.target);
       }), { threshold: .01 });
-      document.querySelectorAll('.head,.spotlight>*,.feature-card,.services article,.about>*,.contact>*').forEach(el => {
+      document.querySelectorAll('.head,.spotlight>*,.feature-card,.services article,.about>*,.contact>*,.app,.post').forEach(el => {
         el.classList.add('reveal');
         reveal.observe(el);
       });
     }
   }
 
+  // Legacy project URLs and links into collapsed sections.
+  const openAnchor = () => {
+    const target = document.getElementById(location.hash.slice(1));
+    if (!target) return;
+    if (target.hasAttribute('data-project-anchor')) {
+      location.replace('projects.html' + location.hash);
+      return;
+    }
+    const details = target.closest('details');
+    if (details && !details.open) {
+      details.open = true;
+      target.scrollIntoView();
+    }
+  };
+  addEventListener('hashchange', openAnchor);
+  openAnchor();
+
+  const catalog = document.querySelector('#catalog-tools');
+  if (catalog) {
+    const search = catalog.querySelector('#project-search');
+    const count = catalog.querySelector('#project-count');
+    const cards = [...document.querySelectorAll('#project-list .app')].map(card => ({
+      card,
+      categories: card.dataset.categories.split(' '),
+      text: card.querySelector('.app-copy').textContent.toLowerCase().replace(/\s+/g, ' ')
+    }));
+    const filter = () => {
+      const query = search.value.trim().toLowerCase().split(/\s+/);
+      const category = catalog.querySelector('input[name="category"]:checked').value;
+      let shown = 0;
+      cards.forEach(({ card, categories, text }) => {
+        const matches = (category === 'all' || categories.includes(category))
+          && query.every(word => text.includes(word));
+        card.hidden = !matches;
+        if (matches) shown += 1;
+      });
+      count.textContent = shown ? shown + (shown === 1 ? ' app' : ' apps') : 'No apps match. Try another search or category.';
+    };
+    catalog.addEventListener('input', filter);
+    catalog.hidden = false;
+    filter();
+  }
+
   // Contact form: prepares an email draft (no server)
   const form = document.querySelector('#form');
+  if (!form) return;
   form.addEventListener('submit', e => {
     e.preventDefault();
     for (const name of ['name', 'message']) {
