@@ -32,7 +32,7 @@
     <span class="brand-text"><span class="brand-name">ABBAS</span><span class="brand-label">Odoo Developer</span></span>
   </a>
   <nav id="links" class="links" aria-label="Main navigation">
-    <a href="#latest">Latest</a><a href="#apps">Apps</a><a href="#services">Services</a><a href="#about">About</a><a href="#updates">Updates</a><a href="#contact" class="nav-cta">Let's talk <span aria-hidden="true">↗</span></a>
+    <a href="#latest">Latest</a><a href="projects.html">Projects</a><a href="#dashboard">Dashboard</a><a href="#services">Services</a><a href="#contact" class="nav-cta">Contact <span aria-hidden="true">↗</span></a>
   </nav>
   <button id="theme" class="icon-btn" type="button" aria-label="Switch to silver theme" title="Change theme"><span aria-hidden="true">☀</span></button>
   <button id="burger" class="icon-btn burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
@@ -40,40 +40,27 @@
 
 <main id="main">
 
-<section class="hero" id="home" aria-labelledby="hero-title"><div class="wrap hero-grid">
-  <div class="hero-copy">
-    <a class="news-pill" href="#latest"><span class="pill-new">NEW</span> Ask ChatWise: ask Odoo in plain words, safely <span aria-hidden="true">→</span></a>
-    <p class="eyebrow">S M Abbas S · Odoo Developer in Karachi, Pakistan</p>
-    <h1 id="hero-title">Business clarity.<br>Built into <span class="gold-text">Odoo.</span></h1>
-    <p class="lead">I connect the way your business works with the software that runs it: custom modules, clean integrations, useful reports and workflows that make sense.</p>
-    <div class="actions">
-      <a class="btn btn-gold" href="#apps">Explore my apps <span aria-hidden="true">↘</span></a>
-      <a class="btn btn-silver" href="#contact">Start a project <span aria-hidden="true">↗</span></a>
+<section class="hero" id="home" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Odoo developer <span aria-hidden="true">/</span> Karachi, Pakistan</p>
+      <h1 id="hero-title">I build apps and<br class="wide-break"> integrations for <span class="gold-text">Odoo.</span></h1>
+      <p class="lead">I'm Abbas, an Odoo developer. I build custom modules, connect Odoo to the tools your team uses, and publish my own apps on the Odoo Apps Store.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="#contact">Hire me <span aria-hidden="true">↗</span></a>
+        <a class="btn btn-silver" href="#apps">See my apps <span aria-hidden="true">↓</span></a>
+      </div>
     </div>
-    <p class="status"><span class="dot" aria-hidden="true"></span> Available for freelance Odoo projects</p>
+    <figure class="portrait">
+      <img src="assets/img/portrait-v5.webp" srcset="assets/img/portrait-v5-small.webp 450w, assets/img/portrait-v5.webp 900w" sizes="(max-width: 720px) 78vw, 390px" width="900" height="1125" alt="S M Abbas S wearing a suit" fetchpriority="high">
+      <figcaption><strong>S M Abbas S</strong><span>Technical &amp; functional developer</span></figcaption>
+    </figure>
   </div>
-  <figure class="portrait">
-    <div class="portrait-frame">
-      <img src="assets/img/portrait-v5.webp" srcset="assets/img/portrait-v5-small.webp 450w, assets/img/portrait-v5.webp 900w" sizes="(max-width:860px) 90vw, 40vw" width="900" height="1125" alt="S M Abbas S wearing a suit" fetchpriority="high">
-    </div>
-    <figcaption><strong>Hi, I'm Abbas.</strong><span>Odoo Technical &amp; Functional Developer</span></figcaption>
-  </figure>
-</div>
-<div class="wrap">
-  <dl class="stats">
-    <div><dt>Published Odoo apps</dt><dd>17</dd></div>
-    <div><dt>App releases on the store</dt><dd>66</dd></div>
-    <div><dt>Odoo versions covered</dt><dd>17–20</dd></div>
-    <div><dt>Automated app tests</dt><dd>10,000+</dd></div>
-  </dl>
-</div>
 </section>
-
-<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Odoo 17</span><span>Odoo 18</span><span>Odoo 19</span><span>Odoo 20</span><span>Python</span><span>PostgreSQL</span><span>OWL / JavaScript</span><span>QWeb &amp; XLSX reports</span><span>REST APIs</span><span>Data migration</span><span>Odoo 17</span><span>Odoo 18</span><span>Odoo 19</span><span>Odoo 20</span><span>Python</span><span>PostgreSQL</span><span>OWL / JavaScript</span><span>QWeb &amp; XLSX reports</span><span>REST APIs</span><span>Data migration</span></div></div>
 
 <section class="section" id="latest" aria-labelledby="latest-title"><div class="wrap">
   <div class="head">
-    <p class="eyebrow">01 · Latest release</p>
+    <p class="eyebrow">Latest release</p>
     <h2 id="latest-title">Ask ChatWise <span class="gold-text">new</span><br><span class="soft">ask Odoo in plain words, safely.</span></h2>
   </div>
   <div class="spotlight">
@@ -102,552 +89,156 @@
   </div>
 </div></section>
 
-<section class="section section-alt" id="apps" aria-labelledby="apps-title"><div class="wrap">
-  <div class="head head-split">
-    <div><p class="eyebrow">02 · Published apps</p><h2 id="apps-title">Real problems.<br><span class="soft">Purpose-built apps.</span></h2></div>
-    <p>Seventeen apps on the Odoo Apps Store (the AI OCR and AI Website Crawler add-ons are inside the AI Knowledge card), each one rebuilt and improved for every new Odoo version, never just ported.</p>
+<section class="section section-alt" id="apps" aria-labelledby="apps-title">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="apps-title">Featured projects</h2>
+      <p>Odoo apps for messaging, AI, data protection and more.</p>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card" id="app-cw">
+        <a href="projects.html#app-cw">
+          <img src="assets/img/cw-inbox.webp" width="1400" height="788" alt="ChatWise team inbox" loading="lazy">
+          <div class="feature-copy">
+            <p class="feature-meta">Flagship · Odoo 19–20</p>
+            <h3>ChatWise <span aria-hidden="true">↗</span></h3>
+            <p>AI inbox, branded chat and campaigns for customer-facing teams.</p>
+          </div>
+        </a>
+      </article>
+      <article class="feature-card" id="app-act">
+        <a href="projects.html#app-act">
+          <img src="assets/img/act-home.webp" width="1400" height="788" alt="AI activity and approvals dashboard" loading="lazy">
+          <div class="feature-copy">
+            <p class="feature-meta">AI governance · Odoo 19–20</p>
+            <h3>AI Control Tower <span aria-hidden="true">↗</span></h3>
+            <p>Give AI staff access to Odoo with approvals, undo and an audit trail.</p>
+          </div>
+        </a>
+      </article>
+      <article class="feature-card" id="app-omni">
+        <a href="projects.html#app-omni">
+          <img src="assets/img/omni-inbox.webp" width="1400" height="788" alt="Omnichannel Inbox with customer history beside the chat" loading="lazy">
+          <div class="feature-copy">
+            <p class="feature-meta">Team messaging · Odoo 17–20</p>
+            <h3>Omnichannel Inbox <span aria-hidden="true">↗</span></h3>
+            <p>Answer WhatsApp, Messenger, Instagram and Telegram from one shared inbox.</p>
+          </div>
+        </a>
+      </article>
+      <article class="feature-card" id="app-wal">
+        <a href="projects.html#app-wal">
+          <img src="assets/img/wal-inbox.webp" width="1400" height="788" alt="Shared WhatsApp inbox" loading="lazy">
+          <div class="feature-copy">
+            <p class="feature-meta">WhatsApp · Odoo 19–20</p>
+            <h3>WhatsApp Inbox Lite <span aria-hidden="true">↗</span></h3>
+            <p>Keep your WhatsApp Business number on your phone and reply together in Odoo.</p>
+          </div>
+        </a>
+      </article>
+      <article class="feature-card" id="app-bg">
+        <a href="projects.html#app-bg">
+          <img src="assets/img/bg-overview.webp" width="1400" height="788" alt="Backup Guardian status and restore checks" loading="lazy">
+          <div class="feature-copy">
+            <p class="feature-meta">Backups · Odoo 17–20</p>
+            <h3>Backup Guardian <span aria-hidden="true">↗</span></h3>
+            <p>Run encrypted backups and verify that they can actually be restored.</p>
+          </div>
+        </a>
+      </article>
+      <article class="feature-card" id="app-sc">
+        <a href="projects.html#app-sc">
+          <img src="assets/img/sc-map.webp" width="1400" height="788" alt="Security Center access map" loading="lazy">
+          <div class="feature-copy">
+            <p class="feature-meta">Access control · Odoo 17–20</p>
+            <h3>Security Center <span aria-hidden="true">↗</span></h3>
+            <p>Map user access, manage record rules and enforce two-factor sign-in.</p>
+          </div>
+        </a>
+      </article>
+    </div>
+    <div class="catalog-cta">
+      <span class="legacy-anchor" id="app-ss" data-project-anchor></span>
+      <span class="legacy-anchor" id="app-dv" data-project-anchor></span>
+      <span class="legacy-anchor" id="app-dfm" data-project-anchor></span>
+      <span class="legacy-anchor" id="app-kn" data-project-anchor></span>
+      <span class="legacy-anchor" id="app-ai" data-project-anchor></span>
+      <span class="legacy-anchor" id="app-loader" data-project-anchor></span>
+      <span class="legacy-anchor" id="app-bulk" data-project-anchor></span>
+      <span class="legacy-anchor" id="app-watchdog" data-project-anchor></span>
+      <span class="legacy-anchor" id="app-access" data-project-anchor></span>
+      <span class="legacy-anchor" id="proof" data-project-anchor></span>
+      <p>Find the rest of my apps, with versions, pricing, screenshots and demos.</p>
+      <a class="btn btn-silver" href="projects.html">See all projects <span aria-hidden="true">→</span></a>
+    </div>
   </div>
+</section>
 
-<article class="app" id="app-wal">
-    <div class="gallery" data-gallery>
-      <div class="gallery-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Messaging · WhatsApp Inbox Lite</span></div>
-      <div class="gallery-stage">
-        <figure><img src="assets/img/wal-inbox.webp" width="1400" height="788" alt="WhatsApp Inbox Lite shared team inbox in Odoo 20" loading="lazy"><figcaption>One shared WhatsApp inbox for the team (Odoo 20)</figcaption></figure>
-        <figure hidden><img src="assets/img/wal-connect.webp" width="1400" height="788" alt="Connect a WhatsApp Business app number with Coexistence" loading="lazy"><figcaption>Connect and keep the number on the phone app</figcaption></figure>
-        <figure hidden><img src="assets/img/wal-waiting.webp" width="1400" height="788" alt="Waiting messages held for the 24-hour rule" loading="lazy"><figcaption>Waiting messages go out when the customer writes</figcaption></figure>
-        <figure hidden><img src="assets/img/wal-quote.webp" width="1400" height="788" alt="Send a quotation by WhatsApp from Odoo" loading="lazy"><figcaption>Send a quotation by WhatsApp with the portal link</figcaption></figure>
-      </div>
-      <div class="gallery-nav"><button type="button" data-prev aria-label="Previous WhatsApp Inbox Lite screenshot">←</button><span class="count" aria-live="polite">01 / 04</span><button type="button" data-next aria-label="Next WhatsApp Inbox Lite screenshot">→</button></div>
-    </div>
-    <div class="app-copy">
-      <p class="app-meta"><span class="chip">v1</span><span>Messaging · WhatsApp, Community</span></p>
-      <h3>WhatsApp Inbox Lite</h3>
-      <p class="app-tag">Keep your number. Answer as a team.</p>
-      <p>WhatsApp for Odoo Community and Enterprise without the Enterprise WhatsApp app: the number stays on the WhatsApp Business app and the team answers from Odoo.</p>
-      <ul class="checks">
-        <li>WhatsApp Coexistence with Meta's Embedded Signup, contacts and 6 months of history imported</li>
-        <li>Shared inbox with several numbers, opening hours and waiting messages after the 24-hour window</li>
-        <li>Quotes, orders and invoices by WhatsApp; a 2,000-message chat opens in 35 ms on Odoo 20</li>
-      </ul>
-      <ul class="versions" aria-label="Available versions">
-        <li class="is-new"><b>20</b> v1 · $49</li>
-        <li class="is-new"><b>19</b> v1 · $49</li>
-      </ul>
-      <a class="link" href="https://apps.odoo.com/apps/modules/20.0/whatsapp_inbox_lite" target="_blank" rel="noopener">Explore on Odoo Apps <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
-
-  <article class="app reverse" id="app-act">
-    <div class="gallery" data-gallery>
-      <div class="gallery-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>AI · AI Control Tower</span></div>
-      <div class="gallery-stage">
-        <figure><img src="assets/img/act-home.webp" width="1400" height="788" alt="AI Control Tower home with AI actions, approvals, checks and the sealed audit log" loading="lazy"><figcaption>Home: what the AI did and what waits for you (Odoo 20)</figcaption></figure>
-        <figure hidden><img src="assets/img/act-check.webp" width="1400" height="788" alt="AI Control Tower stopping a duplicate vendor bill" loading="lazy"><figcaption>Caught by a check: the bill already exists</figcaption></figure>
-        <figure hidden><img src="assets/img/act-plan.webp" width="1400" height="788" alt="AI Control Tower plan with steps, rules and findings waiting for approval" loading="lazy"><figcaption>One plan: approve all steps or only some</figcaption></figure>
-        <figure hidden><img src="assets/img/act-ask-confirm.webp" width="1400" height="788" alt="Ask ChatWise confirm card for a draft vendor bill with lines, total and Yes, do it" loading="lazy"><figcaption>Ask ChatWise: confirm a bill from the chat (Odoo 20)</figcaption></figure>
-        <figure hidden><img src="assets/img/act-undo.webp" width="1400" height="788" alt="AI Control Tower undo of a whole AI session with a preview" loading="lazy"><figcaption>Undo a whole AI session, with a preview</figcaption></figure>
-      </div>
-      <div class="gallery-nav"><button type="button" data-prev aria-label="Previous AI Control Tower screenshot">←</button><span class="count" aria-live="polite">01 / 05</span><button type="button" data-next aria-label="Next AI Control Tower screenshot">→</button></div>
-    </div>
-    <div class="app-copy">
-      <p class="app-meta"><span class="chip chip-gold">New: Ask ChatWise</span><span>AI · AI staff, MCP server, audit</span></p>
-      <h3>AI Control Tower</h3>
-      <p class="app-tag">Hire AI staff for Odoo, safely.</p>
-      <p>A secure MCP server with a manager on top: every AI change is practiced, checked, approved, logged and undoable.</p>
-      <ul class="checks">
-        <li>AI staff on probation, 19 business checks and a fraud guard for changed vendor bank accounts</li>
-        <li>New free Ask ChatWise bridge: staff ask Odoo in plain words in the ChatWise chat, with confirm cards and WhatsApp approval</li>
-        <li>Approve in Odoo or on WhatsApp; scheduled shifts only propose a plan</li>
-        <li>Undo a whole AI session, a hash-chained audit log and a compliance pack; 2,384 automated tests on Odoo 20</li>
-      </ul>
-      <ul class="versions" aria-label="Available versions">
-        <li><b>20</b> v1 · $199</li>
-        <li><b>19</b> v1 · $179</li>
-      </ul>
-      <a class="link" href="https://apps.odoo.com/apps/modules/20.0/ai_control_tower_pro" target="_blank" rel="noopener">Explore on Odoo Apps <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
-
-  <article class="app" id="app-cw">
-    <div class="gallery" data-gallery>
-      <div class="gallery-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Messaging · ChatWise</span></div>
-      <div class="gallery-stage">
-        <figure><img src="assets/img/cw-inbox.webp" width="1400" height="788" alt="ChatWise team inbox: a bakery customer's photo, the AI bot's answer and a teammate taking over" loading="lazy"><figcaption>One team inbox for five channels (Odoo 20)</figcaption></figure>
-        <figure hidden><img src="assets/img/cw-direct-qr.webp" width="1400" height="788" alt="ChatWise Direct Chat share link with QR code and printable card for a shop counter" loading="lazy"><figcaption>Direct Chat: a share link and QR card for each place</figcaption></figure>
-        <figure hidden><img src="assets/img/cw-direct-video.webp" width="1400" height="788" alt="ChatWise browser video call from the customer's own chat page" loading="lazy"><figcaption>Video calls from your own chat page (Odoo 20)</figcaption></figure>
-        <figure hidden><img src="assets/img/cw-campaign.webp" width="1400" height="788" alt="ChatWise campaign audience and cost estimate before sending" loading="lazy"><figcaption>Campaigns with the audience and cost shown first</figcaption></figure>
-      </div>
-      <div class="gallery-nav"><button type="button" data-prev aria-label="Previous ChatWise screenshot">←</button><span class="count" aria-live="polite">01 / 04</span><button type="button" data-next aria-label="Next ChatWise screenshot">→</button></div>
-    </div>
-    <div class="app-copy">
-      <p class="app-meta"><span class="chip">v1.7</span><span>Messaging · AI inbox, own chat app, campaigns</span></p>
-      <h3>ChatWise</h3>
-      <p class="app-tag">Every chat answered, from your own Odoo.</p>
-      <p>An AI omnichannel inbox, your own branded chat app, a company chatbot, campaigns and a staff assistant in one app, with your own AI provider and key.</p>
-      <ul class="checks">
-        <li>WhatsApp, Instagram, Messenger, Telegram and your own Direct Chat page in one inbox, with hand-over to a person and a summary</li>
-        <li>Campaigns with a readable loyalty score, a cost estimate and the best time to send</li>
-        <li>Knowledge bases with who-can-see, encrypted secrets, audit log and a kill switch; 3,055 automated tests on Odoo 20</li>
-      </ul>
-      <ul class="versions" aria-label="Available versions">
-        <li><b>20</b> v1.7 · $249</li>
-        <li><b>19</b> v1.7 · $229</li>
-      </ul>
-      <a class="link" href="https://apps.odoo.com/apps/modules/20.0/chatwise" target="_blank" rel="noopener">Explore on Odoo Apps <span aria-hidden="true">↗</span></a>
-      <p class="fine">Functional documents (PDF): <a class="link" href="assets/docs/ChatWise-Odoo-20-Functional-Document.pdf" target="_blank" rel="noopener">Odoo 20</a> · <a class="link" href="assets/docs/ChatWise-Odoo-19-Functional-Document.pdf" target="_blank" rel="noopener">Odoo 19</a></p>
-    </div>
-  </article>
-
-  <article class="app reverse" id="app-bg">
-    <div class="gallery" data-gallery>
-      <div class="gallery-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Backup · Backup Guardian</span></div>
-      <div class="gallery-stage">
-        <figure><img src="assets/img/bg-overview.webp" width="1400" height="788" alt="Backup Guardian overview with health score, 30-day success calendar and backup size chart" loading="lazy"><figcaption>Overview: health score, 30-day calendar and what was not uploaded again (Odoo 20)</figcaption></figure>
-        <figure hidden><img src="assets/img/bg-restore.webp" width="1400" height="788" alt="Backup Guardian restoring a backup into a new database with live steps" loading="lazy"><figcaption>Restore into a new database, with live steps</figcaption></figure>
-        <figure hidden><img src="assets/img/bg-check.webp" width="1400" height="788" alt="Backup Guardian restore check comparing tables and filestore" loading="lazy"><figcaption>Restore check: proof that the backup restores</figcaption></figure>
-        <figure hidden><img src="assets/img/bg-report.webp" width="1400" height="788" alt="Backup Guardian disaster recovery report as a printable PDF" loading="lazy"><figcaption>Disaster recovery report with this server's real commands</figcaption></figure>
-      </div>
-      <div class="gallery-nav"><button type="button" data-prev aria-label="Previous Backup Guardian screenshot">←</button><span class="count" aria-live="polite">01 / 04</span><button type="button" data-next aria-label="Next Backup Guardian screenshot">→</button></div>
-    </div>
-    <div class="app-copy">
-      <p class="app-meta"><span class="chip">v1</span><span>Backup · Encrypted, verified, restorable</span></p>
-      <h3>Backup Guardian</h3>
-      <p class="app-tag">Backups you have proven you can restore.</p>
-      <p>Scheduled database and filestore backups in a worker process, encrypted, copied to your storage, read back and tested by a real restore, all inside Odoo.</p>
-      <ul class="checks">
-        <li>Odoo 18 adds a backup before every Apps update, overview graphs and scheduled restore checks</li>
-        <li>Odoo 19 adds incremental uploads, a health score per job and webhooks for Teams, Slack, Discord and Telegram</li>
-        <li>Odoo 20 adds restore into a new database and the disaster recovery report; 445 automated tests</li>
-      </ul>
-      <ul class="versions" aria-label="Available versions">
-        <li><b>20</b> v1 · $99</li>
-        <li><b>19</b> v1 · $89</li>
-        <li><b>18</b> v1 · $79</li>
-        <li><b>17</b> v1 · $69</li>
-      </ul>
-      <a class="link" href="https://apps.odoo.com/apps/modules/20.0/backup_guardian" target="_blank" rel="noopener">Explore on Odoo Apps <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
-
-  <article class="app" id="app-sc">
-    <div class="gallery" data-gallery>
-      <div class="gallery-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Security · Security Center</span></div>
-      <div class="gallery-stage">
-        <figure><img src="assets/img/sc-map.webp" width="1400" height="788" alt="Security Center access map with a Sales app selected, showing the groups and users that reach it" loading="lazy"><figcaption>Access Map: click Sales to see every group and user that reaches it (Odoo 20)</figcaption></figure>
-        <figure hidden><img src="assets/img/sc-time.webp" width="1400" height="788" alt="Security Center Time Machine replaying the access map from eight days ago" loading="lazy"><figcaption>Time Machine: the map as it was on Oct 21</figcaption></figure>
-        <figure hidden><img src="assets/img/sc-rules.webp" width="1400" height="788" alt="Security Center record rules manager" loading="lazy"><figcaption>Record rules manager with what-if simulator</figcaption></figure>
-        <figure hidden><img src="assets/img/sc-risks.webp" width="1400" height="788" alt="Security Center risks and audit timeline" loading="lazy"><figcaption>Risk timeline and audit log</figcaption></figure>
-      </div>
-      <div class="gallery-nav"><button type="button" data-prev aria-label="Previous Security Center screenshot">←</button><span class="count" aria-live="polite">01 / 04</span><button type="button" data-next aria-label="Next Security Center screenshot">→</button></div>
-    </div>
-    <div class="app-copy">
-      <p class="app-meta"><span class="chip">v1</span><span>Security · 2FA, access map, record rules</span></p>
-      <h3>Security Center</h3>
-      <p class="app-tag">See who can open what. Make 2FA required.</p>
-      <p>Required two-factor sign-in, password reset and expiry, an interactive access map and a record rules and access rights manager, all on one screen inside Odoo.</p>
-      <ul class="checks">
-        <li>Odoo 18 adds a what-if simulator, saved map views and a 2FA policy impact preview</li>
-        <li>Odoo 19 adds a Ctrl+K command palette, a risk timeline and an optional daily email digest</li>
-        <li>Odoo 20 adds the Time Machine, ir.access support and a keyboard-first interface; 279 automated tests</li>
-      </ul>
-      <ul class="versions" aria-label="Available versions">
-        <li><b>20</b> v1 · $60</li>
-        <li><b>19</b> v1 · $60</li>
-        <li><b>18</b> v1 · $60</li>
-        <li><b>17</b> v1 · $60</li>
-      </ul>
-      <a class="link" href="https://apps.odoo.com/apps/modules/20.0/security_center" target="_blank" rel="noopener">Explore on Odoo Apps <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
-
-<article class="app reverse" id="app-ss">
-    <div class="gallery" data-gallery>
-      <div class="gallery-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Developer tools · SQL Studio</span></div>
-      <div class="gallery-stage">
-        <figure><img src="assets/img/ss-gallery.webp" width="1400" height="788" alt="SQL Studio job template gallery with twelve templates in four groups" loading="lazy"><figcaption>Twelve job templates in four groups (Odoo 20)</figcaption></figure>
-        <figure hidden><img src="assets/img/ss-job.webp" width="1400" height="788" alt="Batch job running with a time-left estimate and a rows per second chart" loading="lazy"><figcaption>A running job with time left and a speed chart</figcaption></figure>
-        <figure hidden><img src="assets/img/ss-night.webp" width="1400" height="788" alt="Job template with a night run window from 22:00 to 06:00" loading="lazy"><figcaption>A purge that waits for its night window</figcaption></figure>
-        <figure hidden><img src="assets/img/ss-dashboard.webp" width="1400" height="788" alt="SQL Studio activity dashboard with reads, writes and errors" loading="lazy"><figcaption>Activity dashboard for admins</figcaption></figure>
-      </div>
-      <div class="gallery-nav"><button type="button" data-prev aria-label="Previous SQL Studio screenshot">←</button><span class="count" aria-live="polite">01 / 04</span><button type="button" data-next aria-label="Next SQL Studio screenshot">→</button></div>
-    </div>
-    <div class="app-copy">
-      <p class="app-meta"><span class="chip">v1</span><span>Developer tools · Data fixes, batch jobs, audit</span></p>
-      <h3>SQL Studio</h3>
-      <p class="app-tag">Fix data with SQL. See it first. Undo it after.</p>
-      <p>A PostgreSQL workbench inside Odoo: a fast editor and result grid, and every UPDATE, INSERT and DELETE runs as a dry run that shows the exact rows before you commit.</p>
-      <ul class="checks">
-        <li>Undo after commit, read-only viewers enforced by PostgreSQL, pausable batch jobs and an append-only audit log</li>
-        <li>Odoo 18 adds a command palette, 60 snippets, a formatter and an EXPLAIN plan tree; Odoo 19 adds shared queries, live job progress and an admin dashboard</li>
-        <li>Odoo 20 adds 12 job templates, night run windows and a time-left estimate; 155 automated tests</li>
-      </ul>
-      <ul class="versions" aria-label="Available versions">
-        <li><b>20</b> v1 · $89</li>
-        <li><b>19</b> v1 · $79</li>
-        <li><b>18</b> v1 · $69</li>
-        <li><b>17</b> v1 · $59</li>
-      </ul>
-      <a class="link" href="https://apps.odoo.com/apps/modules/20.0/sql_studio" target="_blank" rel="noopener">Explore on Odoo Apps <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
-
-  <article class="app" id="app-dv">
-    <div class="gallery" data-gallery>
-      <div class="gallery-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Security · Data Vault Encryption</span></div>
-      <div class="gallery-stage">
-        <figure><img src="assets/img/dv-tour.webp" width="1400" height="788" alt="Data Vault dashboard with the six-step setup guide and a guided tour bubble" loading="lazy"><figcaption>Six-step setup guide with a guided tour</figcaption></figure>
-        <figure hidden><img src="assets/img/dv-live.webp" width="1400" height="788" alt="Background job with a live progress bar showing rows per second and time left" loading="lazy"><figcaption>Jobs run in the background with a live progress bar</figcaption></figure>
-        <figure hidden><img src="assets/img/dv-psql.webp" width="1400" height="788" alt="psql query showing email and phone stored as dv1 ciphertext" loading="lazy"><figcaption>What PostgreSQL, dumps and backups see: ciphertext</figcaption></figure>
-        <figure hidden><img src="assets/img/dv-contact.webp" width="1400" height="788" alt="Odoo contact form showing the same contact in plain text" loading="lazy"><figcaption>What your team sees in Odoo: plain text</figcaption></figure>
-      </div>
-      <div class="gallery-nav"><button type="button" data-prev aria-label="Previous Data Vault Encryption screenshot">←</button><span class="count" aria-live="polite">01 / 04</span><button type="button" data-next aria-label="Next Data Vault Encryption screenshot">→</button></div>
-    </div>
-    <div class="app-copy">
-      <p class="app-meta"><span class="chip">v1</span><span>Security · Contacts, HR, Banking, CRM</span></p>
-      <h3>Data Vault Encryption</h3>
-      <p class="app-tag">Plain in Odoo. Sealed in the database.</p>
-      <p>Field-level encryption at rest for Odoo: chosen fields and attachments are encrypted with AES-256-GCM, the same cipher governments use for TOP SECRET data, before they reach PostgreSQL, so dumps, backups and replicas only hold ciphertext. The master key stays in the server&rsquo;s odoo.conf, so it protects dumps, backups and direct database access, not someone who can read the server&rsquo;s files.</p>
-      <ul class="checks">
-        <li>Presets for contact PII, HR personal data, IBANs and CRM leads; blind index search, raw SQL guard, audit log</li>
-        <li>Key rotation while Odoo runs, a key per department, read and export audit and a GDPR compliance PDF</li>
-        <li>Background jobs with a live progress bar and a guided setup on Odoo 20; 161 automated tests</li>
-      </ul>
-      <ul class="versions" aria-label="Available versions">
-        <li><b>20</b> v1 · $149</li>
-        <li><b>19</b> v1 · $129</li>
-        <li><b>18</b> v1 · $119</li>
-        <li><b>17</b> v1 · $99</li>
-      </ul>
-      <a class="link" href="https://apps.odoo.com/apps/modules/20.0/data_vault_encryption" target="_blank" rel="noopener">Explore on Odoo Apps <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
-
-  <article class="app reverse" id="app-dfm">
-    <div class="gallery" data-gallery>
-      <div class="gallery-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Data quality · Duplicate Finder &amp; Merge</span></div>
-      <div class="gallery-stage">
-        <figure><img src="assets/img/dfm-groups.webp" width="1400" height="788" alt="List of duplicate contact groups with a score and the reason each group matched" loading="lazy"><figcaption>Duplicate groups, each with a score and the reason</figcaption></figure>
-        <figure hidden><img src="assets/img/dfm-filter.webp" width="1400" height="788" alt="Possible duplicates filter in the Contacts list" loading="lazy"><figcaption>A Possible duplicates filter right in the Contacts list</figcaption></figure>
-        <figure hidden><img src="assets/img/dfm-warning.webp" width="1400" height="788" alt="Warning in a new contact form that a similar contact already exists" loading="lazy"><figcaption>A warning when a new contact already exists</figcaption></figure>
-        <figure hidden><img src="assets/img/dfm-merged.webp" width="1400" height="788" alt="Merged contact with a chatter note saying 16 linked records moved here" loading="lazy"><figcaption>After the merge: every linked record moved, noted in the chatter</figcaption></figure>
-      </div>
-      <div class="gallery-nav"><button type="button" data-prev aria-label="Previous Duplicate Finder and Merge screenshot">←</button><span class="count" aria-live="polite">01 / 04</span><button type="button" data-next aria-label="Next Duplicate Finder and Merge screenshot">→</button></div>
-    </div>
-    <div class="app-copy">
-      <p class="app-meta"><span class="chip chip-gold">New v1</span><span>Data quality · Contacts, Products, Leads</span></p>
-      <h3>Duplicate Finder &amp; Merge</h3>
-      <p class="app-tag">One customer, one record.</p>
-      <p>Finds duplicate contacts, products and CRM leads, shows why they match and merges them side by side, with every linked record moved to the record that stays.</p>
-      <ul class="checks">
-        <li>Rules for email, phone, tax ID, similar name, name + city, reference and barcode; incremental nightly scan so big databases stay fast</li>
-        <li>Undo any merge for 30 days; Not duplicates memory; bulk merge of high-confidence groups</li>
-        <li>Free CRM and Inventory add-ons; 140 automated tests on Odoo 20</li>
-      </ul>
-      <ul class="versions" aria-label="Available versions">
-        <li class="is-new"><b>20</b> Free</li>
-        <li class="is-new"><b>19</b> Free</li>
-        <li class="is-new"><b>18</b> Free</li>
-        <li class="is-new"><b>17</b> Free</li>
-      </ul>
-      <a class="link" href="https://apps.odoo.com/apps/modules/20.0/duplicate_finder_merge" target="_blank" rel="noopener">Explore on Odoo Apps <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
-
-  <article class="app" id="app-kn">
-    <div class="gallery" data-gallery>
-      <div class="gallery-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Messaging · AI Knowledge &amp; Media</span></div>
-      <div class="gallery-stage">
-        <figure><img src="assets/img/kn-documents.webp" width="1400" height="788" alt="Knowledge documents list with ready and failed status, pages and chunks" loading="lazy"><figcaption>Documents read into searchable chunks, with status and pages</figcaption></figure>
-        <figure hidden><img src="assets/img/kn-answer.webp" width="1400" height="788" alt="Chatbot answer from an uploaded delivery policy with its source" loading="lazy"><figcaption>An answer from your own policy, with the file and page</figcaption></figure>
-        <figure hidden><img src="assets/img/kn-voice.webp" width="1400" height="788" alt="Voice message with its transcript under the audio in the chat" loading="lazy"><figcaption>A voice message turned into text under the audio</figcaption></figure>
-        <figure hidden><img src="assets/img/kn-results.webp" width="1400" height="788" alt="Knowledge results page with answers from documents and gaps" loading="lazy"><figcaption>Results page: answers from documents, gaps, voice and picture cost</figcaption></figure>
-      </div>
-      <div class="gallery-nav"><button type="button" data-prev aria-label="Previous AI Knowledge and Media screenshot">←</button><span class="count" aria-live="polite">01 / 04</span><button type="button" data-next aria-label="Next AI Knowledge and Media screenshot">→</button></div>
-    </div>
-    <div class="app-copy">
-      <p class="app-meta"><span class="chip chip-gold">New v1</span><span>Messaging · AI</span></p>
-      <h3>AI Knowledge &amp; Media</h3>
-      <p class="app-tag">An AI that learns from your own files.</p>
-      <p>An add-on for AI Sales Assistant and Omnichannel Inbox: the chatbot answers from your PDF, Word, text and CSV files, reads voice messages and understands payment screenshots and product photos.</p>
-      <ul class="checks">
-        <li>Every answer keeps its file and page; with no match the chat goes to a person</li>
-        <li>Knowledge Gaps list of unanswered questions, one click to add to the FAQ</li>
-        <li>1 MB of text read in about 1.2 s, 5,000+ chunks searched in about 39 ms (Odoo 20), 47 automated tests on each version</li>
-        <li>Scanned PDFs and photos: the <a class="link" href="https://apps.odoo.com/apps/modules/20.0/omnichannel_ai_ocr" target="_blank" rel="noopener">AI OCR add-on</a> (Odoo 20, $20; <a class="link" href="https://apps.odoo.com/apps/modules/19.0/omnichannel_ai_ocr" target="_blank" rel="noopener">Odoo 19</a>, $20; <a class="link" href="https://apps.odoo.com/apps/modules/18.0/omnichannel_ai_ocr" target="_blank" rel="noopener">Odoo 18</a>, $20; <a class="link" href="https://apps.odoo.com/apps/modules/17.0/omnichannel_ai_ocr" target="_blank" rel="noopener">Odoo 17</a>, $20) reads them with Tesseract, a 20-page scan in about 27 s</li>
-        <li>Your website too: the <a class="link" href="https://apps.odoo.com/apps/modules/20.0/omnichannel_ai_website" target="_blank" rel="noopener">AI Website Crawler</a> (Odoo 20, $20; <a class="link" href="https://apps.odoo.com/apps/modules/19.0/omnichannel_ai_website" target="_blank" rel="noopener">Odoo 19</a>, $20; <a class="link" href="https://apps.odoo.com/apps/modules/18.0/omnichannel_ai_website" target="_blank" rel="noopener">Odoo 18</a>, $20; <a class="link" href="https://apps.odoo.com/apps/modules/17.0/omnichannel_ai_website" target="_blank" rel="noopener">Odoo 17</a>, $20) re-reads changed pages and alerts you when the site is down</li>
-      </ul>
-      <ul class="versions" aria-label="Available versions">
-        <li class="is-new"><b>20</b> v1 · $20</li>
-        <li class="is-new"><b>19</b> v1 · $20</li>
-        <li class="is-new"><b>18</b> v1 · $20</li>
-        <li class="is-new"><b>17</b> v1 · $20</li>
-      </ul>
-      <a class="link" href="https://apps.odoo.com/apps/modules/20.0/omnichannel_ai_knowledge" target="_blank" rel="noopener">Explore on Odoo Apps <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
-
-  <article class="app reverse" id="app-ai">
-    <div class="gallery" data-gallery>
-      <div class="gallery-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Messaging · AI Sales Assistant</span></div>
-      <div class="gallery-stage">
-        <figure><img src="assets/img/ai-chat.webp" width="1400" height="788" alt="The AI answers a price and stock question from Odoo and drafts a quotation" loading="lazy"><figcaption>Price and stock answered from Odoo, then a draft quotation</figcaption></figure>
-        <figure hidden><img src="assets/img/ai-handoff.webp" width="1400" height="788" alt="Angry customer handed to a person with a note on top of the chat" loading="lazy"><figcaption>An angry customer handed to a person, with a note</figcaption></figure>
-        <figure hidden><img src="assets/img/ai-settings.webp" width="1400" height="788" alt="AI Assistant settings with provider, API key and Test connection" loading="lazy"><figcaption>Provider, your API key and Test connection</figcaption></figure>
-        <figure hidden><img src="assets/img/ai-results.webp" width="1400" height="788" alt="AI Assistant results page" loading="lazy"><figcaption>Results page: what the AI answered and saved</figcaption></figure>
-      </div>
-      <div class="gallery-nav"><button type="button" data-prev aria-label="Previous AI Sales Assistant screenshot">←</button><span class="count" aria-live="polite">01 / 04</span><button type="button" data-next aria-label="Next AI Sales Assistant screenshot">→</button></div>
-    </div>
-    <div class="app-copy">
-      <p class="app-meta"><span class="chip chip-gold">New v1</span><span>Messaging · AI</span></p>
-      <h3>AI Sales Assistant</h3>
-      <p class="app-tag">An AI team member inside your inbox.</p>
-      <p>An add-on for Omnichannel Inbox that answers WhatsApp, Instagram and Messenger customers from your Odoo data, creates leads and draft quotations, and hands over to a person when needed.</p>
-      <ul class="checks">
-        <li>Only a fixed set of tools: it never browses Odoo freely and never sees other customers</li>
-        <li>Off, Suggest only or Auto-reply per channel, with working hours and cost limits</li>
-        <li>About 3 ms added to each incoming message, 71 automated tests; all four versions answer clear FAQ questions with no AI call ($0) and use 64% fewer history tokens</li>
-      </ul>
-      <ul class="versions" aria-label="Available versions">
-        <li class="is-new"><b>20</b> v1 · $20</li>
-        <li class="is-new"><b>19</b> v1 · $20</li>
-        <li class="is-new"><b>18</b> v1 · $20</li>
-        <li class="is-new"><b>17</b> v1 · $20</li>
-      </ul>
-      <a class="link" href="https://apps.odoo.com/apps/modules/20.0/omnichannel_ai_assistant" target="_blank" rel="noopener">Explore on Odoo Apps <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
-
-  <article class="app" id="app-loader">
-    <div class="gallery" data-gallery>
-      <div class="gallery-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Branding · Custom Loading Indicator</span></div>
-      <div class="gallery-stage">
-        <figure><img src="assets/img/cli-preview.webp" width="1400" height="1000" alt="Loading Indicator settings with live preview and effect tiles" loading="lazy"><figcaption>Live preview and 12 effect tiles in Settings</figcaption></figure>
-        <figure hidden><img src="assets/img/cli-live.webp" width="1280" height="720" alt="Company logo loader in the corner of the Odoo CRM pipeline" loading="lazy"><figcaption>Your logo in the corner while a list loads</figcaption></figure>
-        <figure hidden><img src="assets/img/cli-floating.webp" width="1280" height="720" alt="Floating logo loader with the orbit effect and no background" loading="lazy"><figcaption>No background: a floating logo with the orbit effect</figcaption></figure>
-        <figure hidden><img src="assets/img/cli-fullscreen.webp" width="1280" height="720" alt="Full-screen branded loader for a long wait" loading="lazy"><figcaption>Full-screen loader for long waits</figcaption></figure>
-      </div>
-      <div class="gallery-nav"><button type="button" data-prev aria-label="Previous Loading Indicator screenshot">←</button><span class="count" aria-live="polite">01 / 04</span><button type="button" data-next aria-label="Next Loading Indicator screenshot">→</button></div>
-    </div>
-    <div class="app-copy">
-      <p class="app-meta"><span class="chip">v1</span><span>Branding · Interface</span></p>
-      <h3>Custom Loading Indicator</h3>
-      <p class="app-tag">Your logo, not a grey pill.</p>
-      <p>Replace Odoo's "Loading…" pill with your company logo: 12 effects, 6 backgrounds, a branded start screen and a full-screen loader, set per company.</p>
-      <ul class="checks">
-        <li>Company logo or your own PNG, SVG or GIF</li>
-        <li>Live preview, light and dark, position, size and speed</li>
-        <li>No extra server calls, about 8 KB added to Odoo</li>
-      </ul>
-      <ul class="versions" aria-label="Available versions">
-        <li><b>17</b> v1 · $6</li><li><b>18</b> v1 · $6</li><li><b>19</b> v1 · $6</li><li><b>20</b> v1 · $6</li>
-      </ul>
-      <a class="link" href="https://apps.odoo.com/apps/modules/20.0/custom_loading_indicator" target="_blank" rel="noopener">Explore on Odoo Apps <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
-
-  <article class="app reverse" id="app-omni">
-    <div class="gallery" data-gallery>
-      <div class="gallery-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Messaging · Omnichannel Inbox</span></div>
-      <div class="gallery-stage">
-        <figure><img src="assets/img/omni-dashboard.webp" width="1280" height="720" alt="Omnichannel Inbox dashboard with answer times and channel mix" loading="lazy"><figcaption>Dashboard: who is waiting, how fast the team answers</figcaption></figure>
-        <figure hidden><img src="assets/img/omni-inbox.webp" width="1280" height="720" alt="Team inbox with a WhatsApp chat and the customer panel" loading="lazy"><figcaption>One inbox for WhatsApp, Instagram, Messenger and Telegram</figcaption></figure>
-        <figure hidden><img src="assets/img/omni-template.webp" width="1280" height="720" alt="WhatsApp template picker after the 24-hour window" loading="lazy"><figcaption>24-hour window closed: approved templates with preview</figcaption></figure>
-        <figure hidden><img src="assets/img/omni-sell.webp" width="1280" height="720" alt="Quotation PDF sent into a WhatsApp chat" loading="lazy"><figcaption>Quotation PDF sent into the chat with a sign and pay link</figcaption></figure>
-      </div>
-      <div class="gallery-nav"><button type="button" data-prev aria-label="Previous Omnichannel Inbox screenshot">←</button><span class="count" aria-live="polite">01 / 04</span><button type="button" data-next aria-label="Next Omnichannel Inbox screenshot">→</button></div>
-    </div>
-    <div class="app-copy">
-      <p class="app-meta"><span class="chip">v1.3</span><span>Messaging · Sales</span></p>
-      <h3>Omnichannel Inbox</h3>
-      <p class="app-tag">Every customer chat. One team inbox.</p>
-      <p>WhatsApp, Instagram, Messenger and Telegram answered from Odoo, with assignment, answer targets and the customer's quotes and invoices next to the chat.</p>
-      <ul class="checks">
-        <li>Official APIs, one-click Connect, live top-bar badge</li>
-        <li>24-hour window, templates, quick replies, notes</li>
-        <li>Inbox list on 500,000 messages: 11 ms on Odoo 17, 4.5 ms on Odoo 18, 5 ms on Odoo 19</li>
-      </ul>
-      <ul class="versions" aria-label="Available versions">
-        <li><b>17</b> v1.3 · $59</li><li><b>18</b> v1.3 · $69</li><li><b>19</b> v1.3 · $79</li><li><b>20</b> v1.3 · $89</li>
-      </ul>
-      <a class="link" href="https://apps.odoo.com/apps/modules/20.0/omnichannel_inbox" target="_blank" rel="noopener">Explore on Odoo Apps <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
-
-  <article class="app" id="app-bulk">
-    <div class="gallery" data-gallery>
-      <div class="gallery-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Data · Bulk Import &amp; Export</span></div>
-      <div class="gallery-stage">
-        <figure><img src="assets/img/bd3-file-check.webp" width="1140" height="592" alt="Check File listing every problem in an import file before saving" loading="lazy"><figcaption>v3 · Check File: every problem before saving</figcaption></figure>
-        <figure hidden><img src="assets/img/bd3-dry-run.webp" width="1140" height="672" alt="Dry run result showing records that would be created and changed" loading="lazy"><figcaption>v3 · Dry Run: nothing saved, every change listed</figcaption></figure>
-        <figure hidden><img src="assets/img/bd3-batches.webp" width="1010" height="401" alt="Import batches with undo per batch" loading="lazy"><figcaption>v3 · Undo one batch instead of the whole import</figcaption></figure>
-        <figure hidden><img src="assets/img/bd-preview.webp" width="1280" height="760" alt="Bulk import preview showing data before saving" loading="lazy"><figcaption>Preview records exactly as they will be saved</figcaption></figure>
-        <figure hidden><img src="assets/img/bd-schedule.webp" width="1280" height="800" alt="Scheduled export configuration" loading="lazy"><figcaption>Scheduled exports emailed to your team</figcaption></figure>
-      </div>
-      <div class="gallery-nav"><button type="button" data-prev aria-label="Previous Bulk Data screenshot">←</button><span class="count" aria-live="polite">01 / 05</span><button type="button" data-next aria-label="Next Bulk Data screenshot">→</button></div>
-    </div>
-    <div class="app-copy">
-      <p class="app-meta"><span class="chip">v3</span><span>Data · Operations</span></p>
-      <h3>Bulk Data Import / Export</h3>
-      <p class="app-tag">Messy spreadsheets. Clean beginnings.</p>
-      <p>Bring large Excel or CSV files into any Odoo model. Good rows are saved, bad rows come back with the reason, and you can check, dry-run and undo.</p>
-      <ul class="checks">
-        <li>Check File and Dry Run with a change report</li>
-        <li>Skips unchanged rows: re-import 12.6 s → 0.6 s</li>
-        <li>Undo by batch, saved mappings, scheduled exports</li>
-      </ul>
-      <ul class="versions" aria-label="Available versions">
-        <li><b>17</b> Free</li><li><b>18</b> Free</li><li><b>19</b> Free</li><li class="is-new"><b>20</b> Free</li>
-      </ul>
-      <a class="link" href="https://apps.odoo.com/apps/modules/20.0/bulk_data_import_export" target="_blank" rel="noopener">Explore on Odoo Apps <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
-
-  <article class="app reverse" id="app-watchdog">
-    <div class="gallery" data-gallery>
-      <div class="gallery-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>CRM · Stale Opportunity Watchdog</span></div>
-      <div class="gallery-stage">
-        <figure><img src="assets/img/wd4-waiting.webp" width="1280" height="800" alt="Odoo 20 opportunity with a customer waiting for an answer" loading="lazy"><figcaption>v4 · Customer waiting, one-click answer</figcaption></figure>
-        <figure hidden><img src="assets/img/wd4-health.webp" width="1280" height="800" alt="Pipeline Health graph of revenue at risk per salesperson" loading="lazy"><figcaption>v4 · Pipeline Health, day by day</figcaption></figure>
-        <figure hidden><img src="assets/img/wd4-cleanup.webp" width="1280" height="800" alt="Close Dead Deals screen listing long-quiet deals" loading="lazy"><figcaption>v4 · Close dead deals after checking the list</figcaption></figure>
-      </div>
-      <div class="gallery-nav"><button type="button" data-prev aria-label="Previous Watchdog screenshot">←</button><span class="count" aria-live="polite">01 / 03</span><button type="button" data-next aria-label="Next Watchdog screenshot">→</button></div>
-    </div>
-    <div class="app-copy">
-      <p class="app-meta"><span class="chip chip-gold">v4</span><span>CRM · Automation</span></p>
-      <h3>Stale Opportunity Watchdog</h3>
-      <p class="app-tag">Never let a good deal go quiet.</p>
-      <p>Finds the deals that went cold before they are lost, and gives your team the context and tools to get them moving again.</p>
-      <ul class="checks">
-        <li>Customer-waiting alerts, no-next-step check, risk score 0–100</li>
-        <li>Dead-deal clean-up, pipeline health, smart pause, bulk follow-up</li>
-        <li>Daily check on 20,000 deals: 16.5 s → 4.8 s</li>
-      </ul>
-      <ul class="versions" aria-label="Available versions">
-        <li><b>17</b> Free</li><li><b>18</b> Free</li><li><b>19</b> Free</li><li><b>20</b> Free</li>
-      </ul>
-      <a class="link" href="https://apps.odoo.com/apps/modules/20.0/crm_stale_watchdog" target="_blank" rel="noopener">Explore on Odoo Apps <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
-
-  <article class="app" id="app-access">
-    <div class="gallery" data-gallery>
-      <div class="gallery-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Security · User Access Helper</span></div>
-      <div class="gallery-stage">
-        <figure><img src="assets/img/uah4-why.webp" width="1280" height="800" alt="Why can't this user see it check in Odoo 20" loading="lazy"><figcaption>v4 · Why can't this user see it?</figcaption></figure>
-        <figure hidden><img src="assets/img/uah4-risky.webp" width="1280" height="800" alt="Risky access rules found in Odoo 20" loading="lazy"><figcaption>v4 · Risky rules check</figcaption></figure>
-        <figure hidden><img src="assets/img/uah4-snapshot.webp" width="1280" height="800" alt="Rights snapshot listing users whose groups changed" loading="lazy"><figcaption>v4 · Rights snapshots with one-click restore</figcaption></figure>
-        <figure hidden><img src="assets/img/uah4-offboarding.webp" width="1280" height="800" alt="One-click offboarding handing work to a colleague" loading="lazy"><figcaption>v4 · One-click offboarding</figcaption></figure>
-        <figure hidden><img src="assets/img/uah4-overview.webp" width="1280" height="800" alt="Security Overview with failed logins and conflicting roles" loading="lazy"><figcaption>Security Overview with risk flags</figcaption></figure>
-      </div>
-      <div class="gallery-nav"><button type="button" data-prev aria-label="Previous User Access Helper screenshot">←</button><span class="count" aria-live="polite">01 / 05</span><button type="button" data-next aria-label="Next User Access Helper screenshot">→</button></div>
-    </div>
-    <div class="app-copy">
-      <p class="app-meta"><span class="chip chip-gold">v4</span><span>Security · Visibility</span></p>
-      <h3>User Access Helper</h3>
-      <p class="app-tag">The right access. A clearer picture.</p>
-      <p>Understand who can do what and why, catch risky rules, and keep temporary access from becoming permanent.</p>
-      <ul class="checks">
-        <li>"Why can't this user see it?" and risky rules check</li>
-        <li>Rights snapshots, conflicting roles, one-click offboarding</li>
-        <li>2FA by group, temporary access and access reviews</li>
-      </ul>
-      <ul class="versions" aria-label="Available versions">
-        <li><b>17</b> Free</li><li><b>18</b> Free</li><li><b>19</b> Free</li><li class="is-new"><b>20</b> Free</li>
-      </ul>
-      <a class="link" href="https://apps.odoo.com/apps/modules/20.0/user_access_helper" target="_blank" rel="noopener">Explore on Odoo Apps <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
-
-  <div class="perf" id="proof">
-    <div class="perf-intro"><p class="eyebrow">Measured, not promised</p><h3>Faster with<br>every version.</h3><p>Before-and-after benchmarks from my own tests. Results depend on server and data.</p></div>
-    <div class="perf-card"><span class="metric-label">Bulk Data · re-import 1,500 contacts</span><span class="metric-value"><s>12.6 s</s> → <b>0.6 s</b></span><span class="bar"><i style="--w:5%"></i></span></div>
-    <div class="perf-card"><span class="metric-label">Watchdog · daily check, 20,000 deals</span><span class="metric-value"><s>16.5 s</s> → <b>4.8 s</b></span><span class="bar"><i style="--w:29%"></i></span></div>
-    <div class="perf-card"><span class="metric-label">Omnichannel · phone match, 100,000 contacts</span><span class="metric-value"><s>1.32 s</s> → <b>0.4 ms</b></span><span class="bar"><i style="--w:1%"></i></span></div>
-    <div class="perf-card"><span class="metric-label">Access Helper · 2FA check, 5,000 users</span><span class="metric-value"><s>1.6 s</s> → <b>0.04 s</b></span><span class="bar"><i style="--w:3%"></i></span></div>
+<section class="section" id="dashboard" aria-labelledby="dashboard-title">
+  <div class="wrap">
+    <div class="head"><h2 id="dashboard-title">My work at a glance</h2></div>
+  <dl class="stats">
+    <div><dt>Published Odoo apps</dt><dd>17</dd></div>
+    <div><dt>App releases on the store</dt><dd>66</dd></div>
+    <div><dt>Odoo versions covered</dt><dd>17–20</dd></div>
+    <div><dt>Automated app tests</dt><dd>10,000+</dd></div>
+  </dl>
+    <p class="dashboard-links" id="updates"><a class="link" href="projects.html#updates">Release archive <span aria-hidden="true">→</span></a> <a class="link" href="https://www.youtube.com/@abbas-odoo" target="_blank" rel="noopener">YouTube demos <span aria-hidden="true">↗</span></a></p>
   </div>
-</div></section>
+</section>
 
-<section class="section" id="services" aria-labelledby="services-title"><div class="wrap">
-  <div class="head head-split">
-    <div><p class="eyebrow">03 · How I can help</p><h2 id="services-title">Your workflow.<br><span class="soft">My starting point.</span></h2></div>
-    <p>From understanding the requirement to writing and testing the code, I bring the functional and technical sides of Odoo together.</p>
+<section class="section section-alt" id="services" aria-labelledby="services-title">
+  <div class="wrap">
+    <div class="head"><h2 id="services-title">How I can help</h2></div>
+    <div class="services">
+      <article><h3>Custom modules</h3><p>Workflows, automation and access rules shaped around how your team works.</p></article>
+      <article><h3>Integrations &amp; data</h3><p>Connect APIs and webhooks or migrate data from spreadsheets and other systems.</p></article>
+      <article><h3>Functional setup</h3><p>Configure Sales, CRM, Inventory, Purchase, Accounting and Manufacturing.</p></article>
+      <article><h3>Reports &amp; upgrades</h3><p>Build PDF and Excel reports, improve performance and update custom modules.</p></article>
+    </div>
   </div>
-  <div class="services">
-    <article><span class="svc-num">01</span><h3>Custom modules</h3><p>Models, views, wizards and automations shaped around your business, with clear security rules and automated tests.</p><p class="tags">Python · XML · OWL</p></article>
-    <article><span class="svc-num">02</span><h3>Integrations &amp; data</h3><p>REST APIs, webhooks and safe data migrations from Excel, CSV or another system into Odoo.</p><p class="tags">REST APIs · PostgreSQL</p></article>
-    <article><span class="svc-num">03</span><h3>Functional setup</h3><p>Sales, CRM, Inventory, Purchase, Accounting and Manufacturing configured around the people who use them.</p><p class="tags">Process mapping · Configuration</p></article>
-    <article><span class="svc-num">04</span><h3>Reports &amp; upgrades</h3><p>QWeb, PDF and XLSX reports, faster queries, and tested custom-module upgrades from Odoo 17 to 20.</p><p class="tags">QWeb · XLSX · Performance</p></article>
-  </div>
-</div></section>
+</section>
 
-<section class="section section-alt" id="about" aria-labelledby="about-title"><div class="wrap about">
-  <div class="about-copy">
-    <p class="eyebrow">04 · About me</p>
-    <h2 id="about-title">A developer who<br>speaks <span class="gold-text">business.</span></h2>
-    <p>I'm S M Abbas S, Abbas for short. Based in Karachi, I work where business processes meet Odoo development.</p>
-    <p>I care about the details that make software useful: clear screens, safe data, honest estimates, and tests that prove things work. I build custom solutions at Odolution and publish my own Odoo apps.</p>
-    <ul class="skills"><li>Python</li><li>Odoo 17–20</li><li>PostgreSQL</li><li>XML / QWeb</li><li>OWL / JavaScript</li><li>Linux</li><li>Odoo.sh</li><li>Git</li></ul>
-    <p class="langs">Languages: <strong>English</strong> and <strong>Urdu</strong></p>
+<section class="section about-section" id="about" aria-labelledby="about-title">
+  <div class="wrap about">
+    <div class="about-copy">
+      <h2 id="about-title">About me</h2>
+      <p>I develop Odoo solutions at Odolution and publish my own apps. I work with both the people who use Odoo and the code behind their workflows. I’m based in Karachi and work in English and Urdu.</p>
+    </div>
+    <div>
+      <details class="disclosure" id="journey">
+        <summary>Experience and education</summary>
+        <ul class="compact-list">
+          <li><strong>Odoo Technical Developer</strong> · Odolution, since September 2026</li>
+          <li><strong>Python Intern</strong> · Odolution, June–September 2026</li>
+          <li><strong>BS Computer Science</strong> · University of Karachi, 2021–2025</li>
+        </ul>
+      </details>
+      <details class="disclosure" id="process">
+        <summary>How a project works</summary>
+        <p>We agree on the scope, price and timeline. I build in steps you can review on staging, then test with your team before going live.</p>
+      </details>
+    </div>
   </div>
-  <div class="timeline" id="journey">
-    <p class="eyebrow">Experience &amp; education</p>
-    <ol>
-      <li><span class="when">Sep 2026 — present</span><h3>Odoo Technical Developer</h3><p class="where">Odolution</p><p>Custom modules, reports, integrations and corporate Odoo projects.</p></li>
-      <li><span class="when">Jun — Sep 2026</span><h3>Python Intern</h3><p class="where">Odolution</p><p>Worked with the functional and development teams on production projects.</p></li>
-      <li><span class="when">2021 — 2025</span><h3>BS Computer Science</h3><p class="where">University of Karachi</p><p>CGPA 3.17 / 4.0 · Final Year Project I &amp; II: Grade A</p></li>
-      <li><span class="when">2017 — 2021</span><h3>HSC &amp; SSC</h3><p class="where">D. J. Sindh Govt. Science College · KBV CAA Model School</p><p>HSC Pre-Engineering A-1 (92.7%) · SSC Science A-1 (82.2%)</p></li>
-    </ol>
-  </div>
-</div></section>
+</section>
 
-<section class="section" id="updates" aria-labelledby="updates-title"><div class="wrap">
-  <div class="head head-split">
-    <div><p class="eyebrow">05 · Updates from LinkedIn</p><h2 id="updates-title">What I've been<br><span class="soft">shipping lately.</span></h2></div>
-    <p>Every release comes with a short demo video on LinkedIn. <a class="link" href="https://www.linkedin.com/in/sm-abbas-odoo/recent-activity/all/" target="_blank" rel="noopener">See all posts ↗</a> · <a class="link" href="https://www.youtube.com/@abbas-odoo" target="_blank" rel="noopener">Watch on YouTube ↗</a></p>
+<section class="faq-section" id="faq" aria-label="Frequently asked questions">
+  <div class="wrap">
+    <details class="disclosure faq">
+      <summary>Frequently asked questions</summary>
+      <details class="faq-item"><summary>What does a custom Odoo module cost?</summary><p>It depends on the scope. I work from $18 per hour or for a fixed price agreed before I start, and the first 30-minute consultation is free.</p></details>
+      <details class="faq-item"><summary>Which Odoo versions do you work with?</summary><p>Odoo 17, 18, 19 and 20, Community and Enterprise, including upgrades of custom modules between versions.</p></details>
+      <details class="faq-item"><summary>Can you connect Odoo with WhatsApp or another system?</summary><p>Yes. I build integrations with REST APIs and webhooks. My Omnichannel Inbox app already connects Odoo 17, 18, 19 and 20 with WhatsApp, Instagram, Messenger and Telegram through their official APIs. ChatWise adds an AI bot on your Odoo data and campaigns on Odoo 19 and 20.</p></details>
+      <details class="faq-item"><summary>Do you test the modules you build?</summary><p>Every module ships with automated tests: my seventeen published apps have more than 10,000 between them, and each project is checked with your team on a staging database before go-live.</p></details>
+      <details class="faq-item"><summary>How do we start?</summary><p>Send a short description of your Odoo version and the problem you want solved. I reply with questions, then a clear scope, price and timeline.</p></details>
+    </details>
   </div>
-  <ol class="posts">
-    <li class="post is-new"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7535322632729321473/" target="_blank" rel="noopener"><span class="post-top"><time datetime="2026-12-06">Dec 6, 2026</time><span class="chip chip-gold">Odoo 20</span></span><h3>Ask ChatWise on Odoo 20</h3><p>Make a bill from the chat: confirm card with the total, WhatsApp approval over the money limit, undo.</p><span class="post-cta">Watch the demo ↗</span></a></li>
-    <li class="post is-new"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7535320776028266496/" target="_blank" rel="noopener"><span class="post-top"><time datetime="2026-12-06">Dec 6, 2026</time><span class="chip chip-gold">Odoo 19</span></span><h3>Ask ChatWise on Odoo 19</h3><p>Ask which bills are unpaid, stop duplicates, refuse bank changes, all in the ChatWise chat.</p><span class="post-cta">Watch the demo ↗</span></a></li>
-    <li class="post"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7535063131832741889/" target="_blank" rel="noopener"><span class="post-top"><time datetime="2026-12-06">Dec 6, 2026</time><span class="chip chip-gold">Odoo 20</span></span><h3>ChatWise 1.7 on Odoo 20</h3><p>Your own branded chat app with video calls, screen share and auto-translate, no Meta fee per message.</p><span class="post-cta">Watch the demo ↗</span></a></li>
-    <li class="post"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7535062293450166272/" target="_blank" rel="noopener"><span class="post-top"><time datetime="2026-12-06">Dec 6, 2026</time><span class="chip chip-gold">Odoo 19</span></span><h3>ChatWise 1.7 on Odoo 19</h3><p>Direct Chat: a branded chat page, QR cards per place, browser voice calls and customer groups.</p><span class="post-cta">Watch the demo ↗</span></a></li>
-    <li class="post"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7534172494916833280/" target="_blank" rel="noopener"><span class="post-top"><time datetime="2026-12-03">Dec 3, 2026</time><span class="chip chip-gold">Odoo 20</span></span><h3>WhatsApp Inbox Lite is now on Odoo 20</h3><p>Keep your number on the WhatsApp Business app, shared inbox, 35 ms chats, $49 one-time.</p><span class="post-cta">Watch the demo ↗</span></a></li>
-    <li class="post"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7534171745331798016/" target="_blank" rel="noopener"><span class="post-top"><time datetime="2026-12-03">Dec 3, 2026</time><span class="chip chip-gold">Odoo 19</span></span><h3>WhatsApp Inbox Lite is now on Odoo 19</h3><p>WhatsApp for Odoo Community with Coexistence, history import and waiting messages, $49.</p><span class="post-cta">Watch the demo ↗</span></a></li>
-  </ol>
-</div></section>
-
-<section class="section section-alt" id="process" aria-labelledby="process-title"><div class="wrap">
-  <div class="head head-split">
-    <div><p class="eyebrow">06 · How we work</p><h2 id="process-title">Good work starts<br><span class="soft">with a good plan.</span></h2></div>
-    <p>Clear scope, visible progress and a careful handover. You always know what we're building and why.</p>
-  </div>
-  <ol class="process">
-    <li><span>01</span><h3>Discover</h3><p>Your process, your users and what needs to change.</p></li>
-    <li><span>02</span><h3>Define</h3><p>Screens, data, scope, price and a realistic timeline.</p></li>
-    <li><span>03</span><h3>Build</h3><p>Progress you can review in small steps on staging.</p></li>
-    <li><span>04</span><h3>Test</h3><p>Edge cases checked and walked through with your team.</p></li>
-    <li><span>05</span><h3>Deliver</h3><p>Go live with support, notes and an agreed fix window.</p></li>
-  </ol>
-</div></section>
-
-<section class="section" id="faq" aria-labelledby="faq-title"><div class="wrap">
-  <div class="head head-split">
-    <div><p class="eyebrow">07 · Questions</p><h2 id="faq-title">Odoo development,<br><span class="soft">answered.</span></h2></div>
-    <p>The questions clients ask most before we start an Odoo project.</p>
-  </div>
-  <div class="faq">
-    <details class="faq-item"><summary>What does a custom Odoo module cost?</summary><p>It depends on the scope. I work from $18 per hour or for a fixed price agreed before I start, and the first 30-minute consultation is free.</p></details>
-    <details class="faq-item"><summary>Which Odoo versions do you work with?</summary><p>Odoo 17, 18, 19 and 20, Community and Enterprise, including upgrades of custom modules between versions.</p></details>
-    <details class="faq-item"><summary>Can you connect Odoo with WhatsApp or another system?</summary><p>Yes. I build integrations with REST APIs and webhooks. My Omnichannel Inbox app already connects Odoo 17, 18, 19 and 20 with WhatsApp, Instagram, Messenger and Telegram through their official APIs. ChatWise adds an AI bot on your Odoo data and campaigns on Odoo 19 and 20.</p></details>
-    <details class="faq-item"><summary>Do you test the modules you build?</summary><p>Every module ships with automated tests: my seventeen published apps have more than 10,000 between them, and each project is checked with your team on a staging database before go-live.</p></details>
-    <details class="faq-item"><summary>How do we start?</summary><p>Send a short description of your Odoo version and the problem you want solved. I reply with questions, then a clear scope, price and timeline.</p></details>
-  </div>
-</div></section>
+</section>
 
 <section class="section section-alt" id="contact" aria-labelledby="contact-title"><div class="wrap contact">
   <div class="contact-copy">
-    <p class="eyebrow">08 · Let's work together</p>
-    <h2 id="contact-title">What's the next thing<br>we can <span class="gold-text">make better?</span></h2>
-    <p>Tell me about your Odoo challenge and I'll help turn it into a clear next step.</p>
+    <h2 id="contact-title">Let’s talk about your Odoo project</h2>
+    <p>Tell me which Odoo version you use and what you’d like to change.</p>
     <a class="email" href="mailto:abbas031911@gmail.com">abbas031911@gmail.com <span aria-hidden="true">↗</span></a>
     <ul class="offer"><li>From <strong>$18 / hour</strong></li><li>Fixed-price projects</li><li>Free 30-minute consultation</li></ul>
     <div class="socials">
@@ -676,7 +267,7 @@
 <footer class="footer"><div class="wrap footer-inner">
   <a class="brand" href="#home" aria-label="ABBAS, back to top"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="url(#mk-s)"/><path d="M15 46 29 17h7l14 29h-9l-3-7H26l-3 7zm14-14h6l-3-8z" fill="#8a641f"/></svg><span class="brand-text"><span class="brand-name">ABBAS</span><span class="brand-label">Odoo Developer</span></span></a>
   <p>© <span id="year">2026</span> SYED MUHAMMAD ABBAS SHAH (trading as ABBAS) · Built with purpose, in Karachi.</p>
-  <a class="link" href="#home">Back to top ↑</a>
+  <div class="footer-links"><a href="privacy.html">Privacy</a><a href="#home">Back to top ↑</a></div>
 </div></footer>
 
 <script src="js/site.js?v=1"></script>

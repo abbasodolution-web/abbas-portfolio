@@ -32,12 +32,11 @@
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); burger.focus(); } });
   document.addEventListener('click', e => { if (!e.target.closest('.nav')) setMenu(false); });
 
-  // Scroll progress + nav border
-  const nav = document.querySelector('#nav'), bar = document.querySelector('#progress');
+  // Scroll progress
+  const bar = document.querySelector('#progress');
   const onScroll = () => {
     const max = root.scrollHeight - innerHeight;
     bar.style.width = (max > 0 ? root.scrollTop / max * 100 : 0) + '%';
-    nav.classList.toggle('scrolled', root.scrollTop > 10);
   };
   addEventListener('scroll', onScroll, { passive: true });
   addEventListener('resize', onScroll, { passive: true });
@@ -61,7 +60,7 @@
 
   if ('IntersectionObserver' in window) {
     // Highlight the current section in the menu
-    const links = [...menu.querySelectorAll('a')];
+    const links = [...menu.querySelectorAll('a[href^="#"]')];
     const spy = new IntersectionObserver(entries => entries.forEach(entry => {
       if (!entry.isIntersecting) return;
       links.forEach(a => {
@@ -78,10 +77,9 @@
         if (!entry.isIntersecting) return;
         entry.target.classList.add('in');
         reveal.unobserve(entry.target);
-      }), { threshold: .12 });
-      document.querySelectorAll('.head,.spotlight>*,.app>*,.perf,.services article,.about>*,.post,.process li,.contact>*').forEach((el, n) => {
+      }), { threshold: .01 });
+      document.querySelectorAll('.head,.spotlight>*,.feature-card,.services article,.about>*,.contact>*').forEach(el => {
         el.classList.add('reveal');
-        if (el.matches('.services article,.post,.process li')) el.style.transitionDelay = ([...el.parentElement.children].indexOf(el) % 3) * 80 + 'ms';
         reveal.observe(el);
       });
     }
