@@ -288,3 +288,10 @@ button, summary { cursor: pointer; }
 @media (max-width: 560px) {
   .archive-list, .posts { grid-template-columns: minmax(0, 1fr); }
 }
+
+.release-extra { border-left: 2px solid var(--gold); padding-left: 12px; color: var(--muted); }
+.release-extra strong { color: var(--text); }
+.feature-meta .chip { padding: 1px 6px; font-size: .68rem; }
+.video-bar .chip { color: #e9e5dc; background: #303034; }
+.earlier-shots { grid-column: 1 / -1; }
+.earlier-shots .gallery { max-width: 560px; }
