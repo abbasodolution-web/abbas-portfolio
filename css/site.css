@@ -145,7 +145,7 @@ button, summary { cursor: pointer; }
 .release-timeline li a:hover, .release-timeline li a span { color: var(--gold); }
 .release-timeline li p { color: var(--muted); font-size: .88rem; }
 
-.services { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
+.services { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
 .services article { display: grid; align-content: start; gap: 9px; padding-top: 16px; border-top: 1px solid var(--line); }
 .services p, .about p, .disclosure p { color: var(--muted); }
 .about-section { padding-bottom: 28px; }
