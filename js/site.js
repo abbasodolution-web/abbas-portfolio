@@ -3,16 +3,14 @@
   const root = document.documentElement;
   root.classList.add('js');
 
-  // Theme: graphite (dark, default) or silver (light); remembered per visitor.
+  // Theme: follows the visitor's device until they choose; the choice is remembered.
   const themeBtn = document.querySelector('#theme');
   const applyTheme = theme => {
     root.dataset.theme = theme;
-    const dark = theme === 'dark';
-    themeBtn.querySelector('span').textContent = dark ? '☀' : '☾';
-    themeBtn.setAttribute('aria-label', dark ? 'Switch to silver theme' : 'Switch to graphite theme');
-    document.querySelector('meta[name="theme-color"]').content = dark ? '#111214' : '#f4f4f3';
+    themeBtn.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
+    document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#121417' : '#ffffff';
   };
-  applyTheme(root.dataset.theme === 'light' ? 'light' : 'dark');
+  applyTheme(root.dataset.theme === 'dark' ? 'dark' : 'light');
   themeBtn.addEventListener('click', () => {
     applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
     try { localStorage.setItem('theme', root.dataset.theme); } catch { /* works without storage */ }
@@ -24,6 +22,7 @@
   const menu = document.querySelector('#links'), burger = document.querySelector('#burger');
   const setMenu = open => {
     menu.classList.toggle('open', open);
+    if (open) menu.querySelector('a').focus();
     burger.setAttribute('aria-expanded', String(open));
     burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
   };
@@ -32,15 +31,42 @@
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); burger.focus(); } });
   document.addEventListener('click', e => { if (!e.target.closest('.nav')) setMenu(false); });
 
-  // Scroll progress
-  const bar = document.querySelector('#progress');
-  const onScroll = () => {
-    const max = root.scrollHeight - innerHeight;
-    bar.style.width = (max > 0 ? root.scrollTop / max * 100 : 0) + '%';
+  menu.addEventListener('focusout', e => {
+    if (e.relatedTarget && !menu.contains(e.relatedTarget) && e.relatedTarget !== burger) setMenu(false);
+  });
+
+  // Load previews shortly before they scroll into view.
+  const media = document.querySelectorAll('img[data-src]');
+  const loadMedia = el => {
+    if (el.dataset.srcset) el.srcset = el.dataset.srcset;
+    el.src = el.dataset.src;
   };
-  addEventListener('scroll', onScroll, { passive: true });
-  addEventListener('resize', onScroll, { passive: true });
-  onScroll();
+  if ('IntersectionObserver' in window) {
+    const loader = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        loader.unobserve(entry.target);
+        loadMedia(entry.target);
+      }
+    }, { rootMargin: '400px 0px' });
+    media.forEach(el => loader.observe(el));
+  } else {
+    media.forEach(loadMedia);
+  }
+
+  // Show the entire poster until the visitor chooses to play the video.
+  const cover = document.querySelector('.video-cover');
+  if (cover) {
+    const video = cover.nextElementSibling;
+    video.hidden = true;
+    cover.hidden = false;
+    cover.addEventListener('click', () => {
+      cover.hidden = true;
+      video.hidden = false;
+      video.focus();
+      video.play().catch(() => { /* Native controls remain available. */ });
+    });
+  }
 
   // Screenshot galleries
   document.querySelectorAll('[data-gallery]').forEach(gallery => {
@@ -56,35 +82,28 @@
       slides[i].hidden = false;
       count.textContent = pad(i + 1) + ' / ' + pad(slides.length);
     };
+    show(0);
     gallery.querySelector('[data-prev]').addEventListener('click', () => show(-1));
     gallery.querySelector('[data-next]').addEventListener('click', () => show(1));
   });
 
-  if ('IntersectionObserver' in window) {
-    // Highlight the current section in the menu
-    const links = [...menu.querySelectorAll('a[href^="#"]')];
-    const spy = new IntersectionObserver(entries => entries.forEach(entry => {
-      if (!entry.isIntersecting) return;
-      links.forEach(a => {
-        const on = a.hash === '#' + entry.target.id;
-        a.classList.toggle('active', on && !a.classList.contains('nav-cta'));
-        if (on) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
-      });
-    }), { rootMargin: '-40% 0px -55% 0px' });
-    document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
-
-    // Gentle reveal on scroll
-    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      const reveal = new IntersectionObserver(entries => entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add('in');
-        reveal.unobserve(entry.target);
-      }), { threshold: .01 });
-      document.querySelectorAll('.head,.spotlight>*,.feature-card,.services article,.about>*,.contact>*,.app,.post').forEach(el => {
-        el.classList.add('reveal');
-        reveal.observe(el);
-      });
-    }
+  // The home page also has an Apps section. Keep the catalog link intact.
+  if (document.getElementById('home')) {
+    const links = [...menu.querySelectorAll('a')];
+    const sections = links.map(a => document.getElementById(a.hash.slice(1) || 'apps'));
+    let current;
+    const highlight = () => {
+      const marker = Math.max(96, innerHeight * 0.28);
+      const atEnd = scrollY + innerHeight >= root.scrollHeight - 1;
+      const active = atEnd ? links.at(-1) : links[sections.findLastIndex(s => s.getBoundingClientRect().top <= marker)];
+      if (!active || current === active) return;
+      links.forEach(link => link.removeAttribute('aria-current'));
+      active.setAttribute('aria-current', active === links[0] ? 'page' : 'location');
+      current = active;
+    };
+    addEventListener('scroll', highlight, { passive: true });
+    addEventListener('resize', highlight);
+    highlight();
   }
 
   // Legacy project URLs and links into collapsed sections.
@@ -111,10 +130,10 @@
     const cards = [...document.querySelectorAll('#project-list .app')].map(card => ({
       card,
       categories: card.dataset.categories.split(' '),
-      text: card.querySelector('.app-copy').textContent.toLowerCase().replace(/\s+/g, ' ')
+      text: card.querySelector('.app-copy').textContent.toLowerCase().replace(/’/g, "'").replace(/\s+/g, ' ')
     }));
     const filter = () => {
-      const query = search.value.trim().toLowerCase().split(/\s+/);
+      const query = search.value.trim().toLowerCase().replace(/’/g, "'").split(/\s+/);
       const category = catalog.querySelector('input[name="category"]:checked').value;
       let shown = 0;
       cards.forEach(({ card, categories, text }) => {
@@ -130,7 +149,7 @@
     filter();
   }
 
-  // Contact form: prepares an email draft (no server)
+  // Contact form: prepares an email draft or a WhatsApp message (no server)
   const form = document.querySelector('#form');
   if (!form) return;
   form.hidden = false;
@@ -142,10 +161,16 @@
     }
     if (!form.reportValidity()) return;
     const d = new FormData(form);
-    const subject = 'Odoo project enquiry from ' + d.get('name').trim();
-    const body = d.get('message').trim() + '\n\nName: ' + d.get('name').trim() + '\nEmail: ' + d.get('email') + '\nBudget: ' + d.get('budget');
-    location.href = 'mailto:abbas031911@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-    document.querySelector('#note').textContent = 'Your email draft is ready. If no email app opens, write to abbas031911@gmail.com.';
+    const text = d.get('message').trim() + '\n\nName: ' + d.get('name').trim() + '\nEmail: ' + d.get('email') + '\nBudget: ' + d.get('budget');
+    const note = document.querySelector('#note');
+    if (e.submitter && e.submitter.value === 'whatsapp') {
+      const link = Object.assign(document.createElement('a'), { href: 'https://wa.me/923182335569?text=' + encodeURIComponent('Hello Abbas, I need help with Odoo.\n\n' + text), target: '_blank', rel: 'noopener' });
+      document.body.append(link); link.click(); link.remove();
+      note.textContent = 'WhatsApp opens with your text. Press send there.';
+      return;
+    }
+    location.href = 'mailto:abbas031911@gmail.com?subject=' + encodeURIComponent('Odoo project enquiry from ' + d.get('name').trim()) + '&body=' + encodeURIComponent(text);
+    note.textContent = 'Your email draft is ready. If no email app opens, write to abbas031911@gmail.com.';
   });
   form.querySelectorAll('input, textarea').forEach(f => f.addEventListener('input', () => f.setCustomValidity('')));
 })();
